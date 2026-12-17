@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Greenline</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28 Q4 6 28 4 Q28 26 4 28Z" fill="#2f7d3e"/><path d="M4 28 L22 10" stroke="#ffc93c" stroke-width="3" stroke-linecap="round"/></svg>Greenline</a>
+    <nav><a href="index.html">Home</a><a href="contact.html" aria-current="page">Contact</a><a class="btn sun" href="quote.html">Free quote</a></nav>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <h1>Get in touch</h1>
+    <p class="muted">Questions, an odd job, or just want to know if we cover your street? Send a note.</p>
+    <div class="contact">
+      <div>
+        <form class="panel" id="contactForm" novalidate>
+          <div class="fields">
+            <label>Name<input id="cName" autocomplete="name" required></label>
+            <label>Phone (optional)<input id="cPhone" type="tel" autocomplete="tel"></label>
+            <label class="full">Email<input id="cEmail" type="email" autocomplete="email" required></label>
+            <label class="full">Topic
+              <select id="cTopic"><option>General question</option><option>Existing customer</option><option>Commercial property</option><option>Careers</option></select>
+            </label>
+            <label class="full">Message<textarea id="cMsg" required></textarea></label>
+          </div>
+          <p class="err" id="cErr" role="alert" style="margin-top:12px"></p>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+        <div class="panel" id="cOk" hidden>
+          <h3>Message sent</h3>
+          <p id="cOkText"></p>
+          <button class="btn soft" type="button" id="cAgain">Send another</button>
+        </div>
+
+        <h2 style="margin-top:40px">Common questions</h2>
+        <details><summary>Do I need to be home when you come?</summary><p class="muted" style="margin:10px 0 0">No. Just leave gates unlocked and pets inside. We'll text you when the crew arrives and leaves.</p></details>
+        <details><summary>What if it rains on my day?</summary><p class="muted" style="margin:10px 0 0">We move you to the next dry day and send a text with the new date.</p></details>
+        <details><summary>Do you haul away clippings and debris?</summary><p class="muted" style="margin:10px 0 0">Yes, every job includes clean-up and haul-away at no extra charge.</p></details>
+        <details><summary>Can I pause service while I'm on vacation?</summary><p class="muted" style="margin:10px 0 0">Yes. Pause any time with a week's notice.</p></details>
+      </div>
+
+      <aside class="info">
+        <div><b>Call or text</b>(555) 014-7730</div>
+        <div><b>Email</b>hello@greenline.example</div>
+        <div><b>Office hours</b>Mon–Fri 7 AM – 6 PM<br>Sat 8 AM – 1 PM</div>
+        <div><b>Service area</b><p class="muted" style="margin:4px 0 10px">Within 25 miles of Riverton, including:</p>
+          <div class="towns"><span>Riverton</span><span>Oak Hollow</span><span>Millbrook</span><span>Fairhaven</span><span>Stonebridge</span><span>Westfield</span><span>Pine Ridge</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><a class="logo" href="index.html">Greenline</a><p style="margin-top:12px">Landscaping and lawn care for the Riverton area.</p><p class="note">Greenline Landscaping is a fictional business created as a website portfolio demo. Prices, phone and service area are samples.</p></div>
+    <div><h3>Services</h3><a href="quote.html">Instant quote</a><a href="index.html">Lawn care</a><a href="index.html">Seasonal cleanups</a></div>
+    <div><h3>Contact</h3><a href="contact.html">Send a message</a><span>(555) 014-7730</span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
